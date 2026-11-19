@@ -25,6 +25,7 @@ export const Tasks = ({ task, onDelete, onUpdate }: taskListProps) => {
     >
       <div className="flex items-center gap-6">
         <button
+          key={task.id}
           onClick={handleToggle}
           className={`size-5.5 border rounded-xl flex items-center justify-center cursor-pointer ${task.completed ? `bg-[#3A8366] border-[#3A8366]` : `bg-transparent border-[#BDCDC2]`}`}
         >
