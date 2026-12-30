@@ -1,5 +1,5 @@
 export type TaskType = {
-    title:string,
+    name:string,
     id: string,
     completed: boolean
 }

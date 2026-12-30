@@ -1,10 +1,8 @@
+'use client'
+import { CreateTask } from "@/actions";
 import { ChangeEvent, useState, SubmitEvent } from "react";
 
-type taskFormProps = {
-  onCreateTask: (title: string) => void;
-};
-
-export const Input = ({ onCreateTask }: taskFormProps) => {
+export const Input = () => {
   const [taskTitle, setTaskTitle] = useState("");
   const handleCheck = (event: ChangeEvent<HTMLInputElement>) => {
     setTaskTitle(event.target.value);
@@ -12,7 +10,7 @@ export const Input = ({ onCreateTask }: taskFormProps) => {
 
   const handleSubmit = (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
-    onCreateTask(taskTitle);
+    CreateTask(taskTitle)
     setTaskTitle("");
   };
 

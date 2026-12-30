@@ -34,7 +34,7 @@ export const Tasks = ({ task, onDelete, onUpdate }: taskListProps) => {
         <div
           className={`text-sm font-normal ${task.completed ? `text-[#93A096] line-through` : `text-[#30483C]`}`}
         >
-          {task.title}
+          {task.name}
         </div>
       </div>
       <button onClick={handleDelete} className="cursor-pointer size-7 flex justify-center items-center rounded-sm hover:bg-red-400">

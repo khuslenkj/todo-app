@@ -11,7 +11,9 @@ export const TaskList = ({ tasks, onDelete, onUpdate }: taskListProps) => {
   return (
     <div>
       {tasks.map((task) => (
-        <Tasks task={task} onDelete={onDelete} onUpdate={onUpdate} />
+        <div key={task.id}>
+          <Tasks task={task} onDelete={onDelete} onUpdate={onUpdate} />
+        </div>
       ))}
     </div>
   );
