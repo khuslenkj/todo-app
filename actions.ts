@@ -9,7 +9,6 @@ export const GetTask = async (): Promise<TaskType[]> => {
     const response = await fetch(`${url}tasks`)
     if (!response.ok) throw new Error(`Failed to fetch tasks (${response.status})`)
     const result = await response.json()
-    if (!Array.isArray(result?.tasks)) throw new Error("Expected a tasks array")
     return result.tasks
 }
 

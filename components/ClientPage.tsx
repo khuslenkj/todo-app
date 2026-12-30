@@ -65,11 +65,7 @@ export const ClientPage = ({ tasks }: Props) => {
                 onClick={handleClick}
                 key={bttn}
                 id={bttn}
-                className={
-                  btton === bttn
-                    ? "text-sm text-[#236B53] h-full font-semibold cursor-pointer border-b-2 border-[#236B53] "
-                    : "text-sm text-[#7B8680] h-full font-semibold cursor-pointer border-b-2 border-transparent "
-                }
+                className={`text-sm text-[#236B53] h-full font-semibold cursor-pointer border-b-2 ${btton === bttn ? 'border-[#236B53]' : 'border-transparent' }`}
               >
                 {bttn}
               </button>
