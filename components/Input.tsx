@@ -17,19 +17,19 @@ export const Input = () => {
   return (
     <form
       onSubmit={handleSubmit}
-      className="w-152 h-18.5 bg-[#F4F8F5] p-2 flex items-center gap-2 ml-8 rounded-2xl border border-[#DCE9E2]"
+      className="w-full flex-col min-[480px]:flex-row bg-[#F4F8F5] p-2 flex items-center gap-2 rounded-2xl border border-[#DCE9E2]"
     >
       <input
         type="text"
         placeholder="What needs to get done?"
         value={taskTitle}
         onChange={handleCheck}
-        className="focus:bg-white w-113.5 h-14 p-4 text-[#75867E] text-4 font-normal outline-none"
+        className="focus:bg-white w-full min-w-0 min-[480px]:flex-1 h-12 px-2 sm:h-14 sm:px-4 text-[#75867E] text-base font-normal outline-none"
       />
       <button
         disabled={!taskTitle.trim()}
         type="submit"
-        className="disabled:cursor-not-allowed disabled:bg-[#D8E5DD] disabled:text-[#63796C] w-32 h-12 flex justify-center items-center bg-[#236B53] text-sm text-white font-semibold rounded-xl"
+        className="disabled:cursor-not-allowed disabled:bg-[#D8E5DD] disabled:text-[#63796C] w-full min-[480px]:w-32 shrink-0 h-12 flex justify-center items-center bg-[#236B53] text-sm text-white font-semibold rounded-xl"
       >
         + Add task
       </button>

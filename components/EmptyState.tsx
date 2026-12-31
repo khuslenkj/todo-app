@@ -1,5 +1,4 @@
 import { Check } from "lucide-react";
-import { TaskType } from "@/types";
 
 type StyleProp = {
   hasTasks: boolean;

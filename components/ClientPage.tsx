@@ -38,34 +38,34 @@ export const ClientPage = ({ tasks }: Props) => {
   const hidePage = filtered.length > 0 ? "hidden" : "flex";
 
   return (
-    <div className="w-screen h-screen bg-[#F1F4F1] p-12 space-y-8 flex flex-col justify-center items-center ">
-      <div className="text-3xl text-[#213D35] font-semibold">
+    <div className="min-h-dvh px-3 py-6 gap-4 sm:p-8 sm:gap-8 flex flex-col justify-center items-center ">
+      <div className="text-center text-2xl sm:text-3xl text-[#213D35] font-semibold">
         Little List / Todo app
       </div>
-      <div className="text-base text-[#65766C] font-normal ">
+      <div className="text-center text-sm sm:text-base text-[#65766C] font-normal ">
         Desktop · Mobile · Task rows · Input and checkbox states
       </div>
-      <div className="w-2xl bg-white rounded-3xl ">
-        <div className="flex mt-8 ml-8 mb-8 items-center gap-3 ">
+      <div className="w-full max-w-2xl bg-white rounded-3xl p-4 sm:p-8">
+        <div className="flex mb-5 sm:mb-8 items-center gap-3 ">
           <div className="size-11 bg-[#E5F2ED] rounded-2xl flex justify-center items-center">
             <ListTodo color="#23735A" />
           </div>
-          <div className="text-6 text-[#213D35] font-semibold  ">My tasks.</div>
+          <div className="text-xl sm:text-2xl text-[#213D35] font-semibold  ">My tasks.</div>
         </div>
         <Input />
-        <div className="h-14.25 pl-130.25 pt-3 ">
+        <div className="pt-2 pb-3 text-right sm:pt-3 sm:pb-6">
           <div className="text-xs text-[#7A8881] font-normal ">
             Enter to add a task
           </div>
         </div>
-        <div className="w-full h-12 flex px-8 justify-between items-center rounded-md ">
-          <div className="flex gap-7">
+        <div className="min-h-12 flex flex-wrap gap-2 justify-between items-center rounded-md ">
+          <div className="flex flex-wrap gap-x-4 sm:gap-x-7">
             {stateCategory.map((bttn) => (
               <button
                 onClick={handleClick}
                 key={bttn}
                 id={bttn}
-                className={`text-sm text-[#236B53] h-full font-semibold cursor-pointer border-b-2 ${btton === bttn ? 'border-[#236B53]' : 'border-transparent' }`}
+                className={`text-sm text-[#236B53] min-h-12 font-semibold cursor-pointer border-b-2 ${btton === bttn ? 'border-[#236B53]' : 'border-transparent' }`}
               >
                 {bttn}
               </button>
